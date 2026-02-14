@@ -1,0 +1,30 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Файлы с секретами (если будут)
+.env
+*.env
+
+# Базы данных (если используешь SQLite)
+*.db
+*.sqlite3
+
+# Логи
+logs/
+*.log
